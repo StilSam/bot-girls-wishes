@@ -1,0 +1,31 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Локальные базы данных
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Виртуальное окружение и кеши Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Настройки IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
